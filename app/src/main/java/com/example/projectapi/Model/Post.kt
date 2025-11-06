@@ -6,3 +6,9 @@ data class Post(
     val title: String,
     val body: String
 )
+
+class User(
+    val userName: String,
+    val email: String,
+    val password: String
+)
